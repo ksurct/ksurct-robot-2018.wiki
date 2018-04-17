@@ -1,0 +1,1 @@
+References for the hardware and libraries used in this project. 
